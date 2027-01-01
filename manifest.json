@@ -1,20 +1,10 @@
 {
-  "version": "corpus-v20261225-1748",
-  "updated_at_utc": "2026-12-25T17:48:02.653294+00:00",
-  "total_rows": 80392,
-  "tier_c_ko_ilju": 28,
-  "gzip_bytes": 89178069,
-  "gzip_sha256": "b103a5adde104fc6e44e341252c253b08e7acdaaeb4fe4bf82a557e62512546c",
+  "rows": 83273,
+  "sha256": "9506c725f831885e4865475750c1a1dab56892cf49afc0f40d8e163c8b7eac3d",
+  "size_bytes": 93919844,
   "parts": [
-    {
-      "filename": "corpus_500k.db.gz.part00",
-      "bytes": 46137344,
-      "sha256": "2e5e39ea069f54aa5a32e68a42e6404eb388d0e816481bda2eda6791c0da4866"
-    },
-    {
-      "filename": "corpus_500k.db.gz.part01",
-      "bytes": 43040725,
-      "sha256": "2a52b046a751b5284f86f62ea1c277fa1aab2ef8c33b676b495183e8eff1fa5a"
-    }
-  ]
+    "corpus_500k.db.gz.part00",
+    "corpus_500k.db.gz.part01"
+  ],
+  "updated_at": "2027-01-01T08:35:54.478612+00:00"
 }
