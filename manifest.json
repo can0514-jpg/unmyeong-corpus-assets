@@ -1,10 +1,11 @@
 {
-  "rows": 83273,
-  "sha256": "9506c725f831885e4865475750c1a1dab56892cf49afc0f40d8e163c8b7eac3d",
-  "size_bytes": 93919844,
+  "rows": 86237,
+  "sha256": "6eac3859efdc086983df3794d6748538ba6227f67a7dbb39e3bb5e7651c8ccb2",
+  "size_bytes": 98721887,
   "parts": [
     "corpus_500k.db.gz.part00",
-    "corpus_500k.db.gz.part01"
+    "corpus_500k.db.gz.part01",
+    "corpus_500k.db.gz.part02"
   ],
-  "updated_at": "2027-01-01T08:35:54.478612+00:00"
+  "updated_at": "2027-01-02T08:47:38.224379+00:00"
 }
